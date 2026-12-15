@@ -1,0 +1,17 @@
+pipeline{
+  agent any{
+    ENVIRONMENT='localhost'
+    IMAGE_NAME='abh-new'
+
+    Stages{
+      stage(checkout scm){
+        steps{
+          checkout scm
+        }
+      }
+
+      stage(run and build the application){
+        step{
+          bat "C
+  
+        
